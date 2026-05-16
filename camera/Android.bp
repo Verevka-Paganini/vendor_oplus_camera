@@ -1583,6 +1583,7 @@ android_app_import {
     overrides: [
         "Camera2",
         "GoogleCameraGo",
+        "Aperture",
     ],
     certificate: "platform",
     dex_preopt: {
